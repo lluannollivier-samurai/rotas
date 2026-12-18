@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            style="@style/SectionTitle"
+            android:text="@string/criar_nova_rota" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:text="@string/data_da_rota" />
+
+        <EditText
+            android:id="@+id/edtDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:drawable/edit_text"
+            android:padding="12dp"
+            android:enabled="false"
+            android:textColor="@color/text_primary"
+            android:textSize="16sp" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:text="@string/nome_da_rota_opcional"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/edtRouteName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:drawable/edit_text"
+            android:padding="12dp"
+            android:hint="@string/ex_rota"
+            android:inputType="textCapSentences"
+            android:textColor="@color/text_primary"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/btnSaveRoute"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/salvar_e_cadastrar" />
+
+        <Button
+            android:id="@+id/btnCancel"
+            style="@style/Widget.AppRotas.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/cancelar" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+        <TextView style="@style/SectionTitle" android:text="@string/lista_entregas" />
+        <TextView
+            android:id="@+id/txtHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_secondary"
+            android:text="Pendentes podem ser reorganizadas arrastando. Toque em uma pendente para ações."
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="12dp"
+            android:paddingBottom="12dp">
+
+            <TextView
+                android:id="@+id/headerPending"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/pendentes"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="@color/status_pending"
+                android:padding="8dp"
+                android:background="@color/status_pending_bg" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerPending"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:layout_marginTop="6dp" />
+
+            <TextView
+                android:id="@+id/emptyPending"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/nenhuma_pendente"
+                android:textColor="@color/text_secondary"
+                android:padding="12dp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/headerDone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/concluidas"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="@color/status_done"
+                android:padding="8dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/status_done_bg" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerDone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:layout_marginTop="6dp" />
+
+            <TextView
+                android:id="@+id/emptyDone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nenhuma entrega concluída."
+                android:textColor="@color/text_secondary"
+                android:padding="12dp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/headerCanceled"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/canceladas"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="@color/status_canceled"
+                android:padding="8dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/status_canceled_bg" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerCanceled"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:layout_marginTop="6dp" />
+
+            <TextView
+                android:id="@+id/emptyCanceled"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nenhuma entrega cancelada."
+                android:textColor="@color/text_secondary"
+                android:padding="12dp"
+                android:visibility="gone" />
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:background="@color/surface"
+        android:elevation="4dp">
+        <Button
+            android:id="@+id/btnBack"
+            style="@style/Widget.AppRotas.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/voltar" />
+    </LinearLayout>
+</LinearLayout>

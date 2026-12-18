@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- High-contrast palette for outdoor/sunlight readability -->
+    <color name="primary">#0B5E3B</color>
+    <color name="primary_dark">#08452B</color>
+    <color name="primary_light">#DDF3E8</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="secondary">#F9A825</color>
+    <color name="secondary_dark">#C17900</color>
+
+    <color name="background">#F7F8F6</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_alt">#EEF2EE</color>
+    <color name="text_primary">#111111</color>
+    <color name="text_secondary">#333333</color>
+    <color name="divider">#C9D2C9</color>
+
+    <color name="status_done">#1B7F3A</color>
+    <color name="status_done_bg">#E6F6EA</color>
+    <color name="status_canceled">#C62828</color>
+    <color name="status_canceled_bg">#FDEAEA</color>
+    <color name="status_pending">#B86A00</color>
+    <color name="status_pending_bg">#FFF6DD</color>
+
+    <color name="danger">#C62828</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

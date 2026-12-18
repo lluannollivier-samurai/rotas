@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            style="@style/SectionTitle"
+            android:text="@string/rota_em_andamento" />
+
+        <TextView
+            android:id="@+id/txtRouteInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:paddingBottom="10dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+            <TextView android:id="@+id/txtStatTotal" style="@style/StatBox" android:text="Total\n0" />
+            <TextView android:id="@+id/txtStatDone" style="@style/StatBox" android:text="Concluídas\n0" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+            <TextView android:id="@+id/txtStatPending" style="@style/StatBox" android:text="Pendentes\n0" />
+            <TextView android:id="@+id/txtStatCanceled" style="@style/StatBox" android:text="Canceladas\n0" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/proxima_entrega"
+            android:textColor="@color/primary"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:paddingBottom="6dp" />
+
+        <LinearLayout
+            android:id="@+id/cardNext"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/surface"
+            android:padding="16dp"
+            android:elevation="2dp">
+
+            <TextView
+                android:id="@+id/txtNextTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:text="@string/nenhuma_pendente" />
+
+            <TextView
+                android:id="@+id/txtNextDetails"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_secondary"
+                android:textSize="15sp"
+                android:paddingTop="6dp"
+                android:text="" />
+
+            <TextView
+                android:id="@+id/txtNextNotes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp"
+                android:paddingTop="6dp"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/layoutNextActions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="14dp">
+
+                <Button
+                    android:id="@+id/btnDone"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:text="@string/concluir" />
+
+                <Button
+                    android:id="@+id/btnCancelDelivery"
+                    style="@style/Widget.AppRotas.Button.Outlined"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/cancelar"
+                    android:textColor="@color/danger" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnEditDelivery"
+                style="@style/Widget.AppRotas.Button.Tonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/editar_entrega" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnViewList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="@string/ver_lista" />
+
+        <Button
+            android:id="@+id/btnAddDelivery"
+            style="@style/Widget.AppRotas.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/adicionar_entrega_curta" />
+
+        <Button
+            android:id="@+id/btnFinishRoute"
+            style="@style/Widget.AppRotas.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/finalizar_rota" />
+
+    </LinearLayout>
+</ScrollView>
